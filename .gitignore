@@ -27,3 +27,12 @@ data/
 # public on GitHub, uncomment the next line so your papers stay local only.
 # *.pdf
 __pycache__/
+
+# rubber_search – large intermediates
+rubber_search/**/af_out/
+rubber_search/**/af_in/
+*.pkl
+*.pdb
+*.dmnd
+*.hmm
+*.faa

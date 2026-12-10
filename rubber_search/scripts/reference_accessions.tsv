@@ -1,0 +1,23 @@
+accession	name	enzyme_family	organism
+Q3L8N0	Lcp_K30	Lcp	Streptomyces sp. K30
+H6N162	Lcp1_VH2	Lcp	Gordonia polyisoprenivorans VH2
+H6N4Z1	Lcp2_VH2	Lcp	Gordonia polyisoprenivorans VH2
+Q7X0P3	RoxA_35Y	RoxA	Steroidobacter cummioxidans 35Y
+A0A1S6Q8F9	RoxB_35Y	RoxB	Steroidobacter cummioxidans 35Y
+A0A0M4UPQ3	RoxB_NS21	RoxB	Rhizobacter gummiphilus NS21
+A0A0K8P6T7	PETH_PSEAN	PET_cutinase	Pseudideonella sakaiensis (Ideonella sakaiensis)
+G9BY57	PETH_UNKP	PET_cutinase	Unknown prokaryotic organism
+Q6A0I4	PETH2_THEFU	PET_cutinase	Thermobifida fusca (Thermomonospora fusca)
+A0AA82WPD4	PHL7_UNKP	PET_cutinase	Unknown prokaryotic organism
+P13398	NYLA_PAEUR	Nylon_polyamide	Paenarthrobacter ureafaciens
+P07061	NYLB_PAEUR	Nylon_polyamide	Paenarthrobacter ureafaciens
+Q79F77	NYLC_PAEUR	Nylon_polyamide	Paenarthrobacter ureafaciens
+O06834	STYA_PSEFL	Styrene_sty	Pseudomonas fluorescens
+O06836	STYC_PSEFL	Styrene_sty	Pseudomonas fluorescens
+P12691	ALKB_ECTOL	Polyethylene_alkane	Ectopseudomonas oleovorans (Pseudomonas oleovorans)
+Q0VKZ3	ALKB1_ALCBS	Polyethylene_alkane	Alcanivorax borkumensis (strain ATCC 700651 / DSM 11573 / NCIMB 13689 / SK2)
+Q4KBS6	Q4KBS6_PSEF5	Polyurethane	Pseudomonas fluorescens (strain ATCC BAA-477 / NRRL B-23932 / Pf-5)
+Q4KBS3	Q4KBS3_PSEF5	Polyurethane	Pseudomonas fluorescens (strain ATCC BAA-477 / NRRL B-23932 / Pf-5)
+P54998	DSZC_RHOSG	Desulfurization_dsz	Rhodococcus qingshengii
+P54995	DSZA_RHOSG	Desulfurization_dsz	Rhodococcus qingshengii
+P54997	DSZB_RHOSG	Desulfurization_dsz	Rhodococcus qingshengii
