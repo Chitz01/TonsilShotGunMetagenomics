@@ -24,3 +24,16 @@ barplot(tm, las=2, border=NA, ylim=c(0,1), cex.names=0.8, col=ifelse(tm>0.5,"#2c
 abline(h=0.5, lty=2, col="grey40")
 dev.off()
 cat("figures written\n")
+bh  <- read.delim(file.path(REP,"best_structural_hit.tsv"), header=FALSE, stringsAsFactors=FALSE)
+lab <- sub("^MEGAHIT-MetaBAT2Refined-","",bh$V1)
+col <- rep("#2c7fb8", nrow(bh))
+col[grep("POSCTRL", bh$V1)]      <- "#31a354"
+col[grep("MLFCJP_00842", bh$V1)] <- "#d95f02"
+png(file.path(REP,"fig3_candidate_tmscores.png"), width=1900, height=1100, res=170, type="cairo")
+par(mar=c(15,5,4,3))
+barplot(bh$V3, names.arg=lab, las=2, border=NA, col=col, ylim=c(0,1), cex.names=0.75,
+  ylab="TM-score vs best reference",
+  main="Candidate structures against reference enzymes")
+legend("topright", bty="n", fill=c("#31a354","#2c7fb8","#d95f02"),
+  legend=c("positive control","candidates","verified negative"))
+dev.off()
