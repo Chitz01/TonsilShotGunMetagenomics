@@ -20,7 +20,7 @@ png(file.path(REP,"fig2_tmscore_calibration.png"), width=1700, height=1000, res=
 par(mar=c(10,5,4,3))
 barplot(tm, las=2, border=NA, ylim=c(0,1), cex.names=0.8, col=ifelse(tm>0.5,"#2c7fb8","#d9d9d9"),
   ylab="TM-score vs AlphaFold model of Q3L8N0",
-  main="Positive control against all references")
+  main="Positive control: Q3L8N0 vs 14 of 22 references above E-value cutoff")
 abline(h=0.5, lty=2, col="grey40")
 dev.off()
 cat("figures written\n")
