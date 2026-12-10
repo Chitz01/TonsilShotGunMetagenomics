@@ -11,8 +11,8 @@ hydrolases), phthalate esterases, styrene (Sty), polyethylene (AlkB/CYP153),
 nylon (polyamidases), dibenzothiophene desulfurization.
 
 Candidates curated manually, then `11_build_reference_set.sh` wrote the kept
-accessions to `reference_accessions.tsv` and their Pfam models to
-`pfam_models.txt`. Final set: 22 reference proteins.
+accessions to `reference_accessions.tsv` and Pfam models to `pfam_models.txt`.
+Final set: 22 reference proteins.
 
 ## Sequence search
 
@@ -34,7 +34,7 @@ styrene, polyethylene or rubber.
 `20_alphafold_array.sh`, `21_collect_and_search.sh`
 
 Reference structures taken from AlphaFold DB (v6) rather than predicted.
-Candidate structures predicted with AlphaFold 2.3.4 (`full_dbs`, monomer,
+Candidate structures predicted with AlphaFold 2.3.4 (full_dbs, monomer,
 relaxation disabled). Compared with Foldseek against the reference set.
 
 Shortlist (12 proteins): top 3 DIAMOND hits per surviving class, top 5
@@ -44,15 +44,14 @@ non-candidate as a negative control.
 ### Pipeline validation
 
 Q3L8N0 (Lcp, Streptomyces sp. K30) re-predicted from sequence and compared
-with its own AlphaFold DB model:
-- TM-score 0.951, LDDT 0.961
-- mean pLDDT 90.3 (AlphaFold DB reports 89.8)
+with its own AlphaFold DB model: TM-score 0.951, LDDT 0.961, mean pLDDT 90.3
+(AlphaFold DB reports 89.8).
 
 Same-family references score TM 0.90-0.95 against each other; unrelated
-references score 0.15-0.29. 
+references score 0.15-0.29.
 
 ## Notes
 
-`run_alphafold_patched.py` is the LUNARC `run_alphafold.py` with two fixes
-for the ColabFold-patched build: `model_runner.predict()` returns a tuple
-rather than a dict, and `ranking_debug.json` writing fails on numpy arrays.
+`run_alphafold_patched.py` is the LUNARC `run_alphafold.py` with fixes for
+the ColabFold-patched build: `model_runner.predict()` returns a tuple rather
+than a dict, and `ranking_debug.json` writing fails on numpy arrays.
