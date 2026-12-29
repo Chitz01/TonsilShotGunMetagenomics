@@ -1,0 +1,145 @@
+==================================================================
+MEGAHIT-MetaBAT2Refined-SRS019026.43|IHJEHN_00035
+  IHJEHN_00027            Haloacid dehalogenase-like hydrolase
+  IHJEHN_00028            Putative small multi-drug export protein
+  IHJEHN_00029            tRNA-Ile(gat)
+  IHJEHN_00030            tRNA-Ala(tgc)
+  IHJEHN_00031            C39 family peptidase
+  IHJEHN_00032            Streptococcus sRNA SpF59 (ldcC RNA)
+  IHJEHN_00033            Transketolase, pyridine binding domain protein
+  IHJEHN_00034            Transketolase, thiamine diphosphate binding domain protein
+  IHJEHN_00035   <<<HIT   Peptidase family T4
+  IHJEHN_00036            5'-deoxynucleotidase
+  IHJEHN_00037            LPXTG-motif cell wall anchor domain protein
+  IHJEHN_00038            Isopeptide-forming domain-containing fimbrial protein
+==================================================================
+MEGAHIT-MetaBAT2Refined-SRS019026.6|JFHEFC_0843
+  JFHEFC_0841             IS200/IS605 family transposase
+  JFHEFC_0842             transfer-messenger RNA, SsrA
+  JFHEFC_0843    <<<HIT   Peptidase family T4
+  JFHEFC_0844             Pseudouridine synthase
+  JFHEFC_0845             signal peptidase II
+==================================================================
+MEGAHIT-MetaBAT2Refined-SRS098620.11|OKNNIM_00710
+  OKNNIM_00709            DEAD/DEAH box helicase
+  OKNNIM_00710   <<<HIT   Peptidase family T4
+  OKNNIM_00711            dCTP deaminase
+  OKNNIM_00712            DNA-binding helix-turn-helix protein
+  OKNNIM_00713            3-hydroxybutyryl-CoA dehydrogenase
+  OKNNIM_00714            HEPN domain-containing protein
+  OKNNIM_00715            large-conductance mechanosensitive channel protein MscL
+==================================================================
+MEGAHIT-MetaBAT2Refined-SRS143062.14|NCJAAH_01367
+  NCJAAH_01367   <<<HIT   L-aminopeptidase/D-esterase
+  NCJAAH_01368            ATP-dependent zinc metalloprotease FtsH
+  NCJAAH_01369            Asp23/Gls24 family envelope stress response protein
+  NCJAAH_01370            Polymerase/histidinol phosphatase N-terminal domain-containing protein
+  NCJAAH_01371            Metallophosphoesterase
+  NCJAAH_01372            hypothetical protein
+  NCJAAH_01373            hypothetical protein
+==================================================================
+MEGAHIT-MetaBAT2Refined-SRS147149.6|LMMJCP_01082
+  LMMJCP_01079            Streptococcus sRNA SpF59 (ldcC RNA)
+  LMMJCP_01080            Transketolase, pyridine binding domain protein
+  LMMJCP_01081            Transketolase, thiamine diphosphate binding domain protein
+  LMMJCP_01082   <<<HIT   Peptidase family T4
+  LMMJCP_01083            5'-deoxynucleotidase
+  LMMJCP_01084            Glucosaminidase domain-containing protein
+==================================================================
+MEGAHIT-MaxBin2Refined-SRS144374.028|KIFIBF_00795
+  KIFIBF_00788            Terminase large subunit-like endonuclease domain-containing protein
+  KIFIBF_00789            C39 family peptidase
+  KIFIBF_00790            hypothetical protein
+  KIFIBF_00791            hypothetical protein
+  KIFIBF_00792            Transposase
+  KIFIBF_00793            S41 family peptidase
+  KIFIBF_00794            autotransporter domain-containing protein
+  KIFIBF_00795   <<<HIT   P1 family peptidase
+  KIFIBF_00796            hypothetical protein
+  KIFIBF_00797            SHOCT-like domain-containing protein
+  KIFIBF_00798            Recombinase
+  KIFIBF_00799            Recombinase
+  KIFIBF_00800            Recombinase
+  KIFIBF_00801            Pyrimidine dimer DNA glycosylase
+  KIFIBF_00802            Transposase IS701-like DDE domain-containing protein
+  KIFIBF_00803            Transcriptional regulator, AraC family
+==================================================================
+MEGAHIT-MaxBin2Refined-SRS144427.002|OMODMO_00949
+  OMODMO_00941            HNH endonuclease domain protein
+  OMODMO_00942            RdgB/HAM1 family non-canonical purine NTP pyrophosphatase
+  OMODMO_00943            ribonuclease PH
+  OMODMO_00944            Metallo-beta-lactamase domain-containing protein
+  OMODMO_00945            glutamate racemase
+  OMODMO_00946            SGNH hydrolase-type esterase domain-containing protein
+  OMODMO_00947            glutamine--fructose-6-phosphate transaminase (isomerizing)
+  OMODMO_00948            Peptidase, S54 family
+  OMODMO_00949   <<<HIT   Peptidase family T4
+  OMODMO_00950            DUF2017 domain-containing protein
+  OMODMO_00951            ATP-dependent Clp protease adapter ClpS
+  OMODMO_00952            SCP-like protein
+  OMODMO_00953            nicotinate phosphoribosyltransferase
+  OMODMO_00954            DNA 5'-3' helicase
+  OMODMO_00955            peptidyl-tRNA hydrolase
+  OMODMO_00956            phosphoserine phosphatase SerB
+  OMODMO_00957            cytochrome c oxidase subunit I
+==================================================================
+MEGAHIT-MetaBAT2Refined-SRS014473.10_sub|NEOBMD_00356
+  NEOBMD_00348            Glutamate dehydrogenase
+  NEOBMD_00349            orotate phosphoribosyltransferase
+  NEOBMD_00350            orotidine-5'-phosphate decarboxylase
+  NEOBMD_00351            ACT domain-containing protein
+  NEOBMD_00352            UPF0210 protein HMPREF9200_0941
+  NEOBMD_00353            S-adenosyl-L-homocysteine hydrolase, NAD binding-like domain protein
+  NEOBMD_00354            Glycerol dehydrogenase
+  NEOBMD_00355            hypothetical protein
+  NEOBMD_00356   <<<HIT   Peptidase family T4
+  NEOBMD_00357            tRNA-Asn(gtt)
+  NEOBMD_00358            tRNA-Glu(ttc)
+==================================================================
+MEGAHIT-MetaBAT2Refined-SRS065542.37|KGPKPC_00379
+  KGPKPC_00377            DUF4878 domain-containing protein
+  KGPKPC_00378            phosphoenolpyruvate synthase
+  KGPKPC_00379   <<<HIT   P1 family peptidase
+  KGPKPC_00380            2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase
+  KGPKPC_00381            Poly(A) polymerase I
+  KGPKPC_00382            HAD-IB family hydrolase
+  KGPKPC_00383            DnaA regulatory inactivator Hda
+  KGPKPC_00384            Phosphoribosylformylglycinamidine cyclo-ligase
+  KGPKPC_00385            UDP-N-acetylmuramate:L-alanyl-gamma-D-glutamyl-meso-diaminopimelate ligase
+==================================================================
+MEGAHIT-MetaBAT2Refined-SRS143214.24|KGEJJG_00842
+  KGEJJG_00834            TIGR00245 family protein
+  KGEJJG_00835            Glutamate dehydrogenase
+  KGEJJG_00836            orotate phosphoribosyltransferase
+  KGEJJG_00837            orotidine-5'-phosphate decarboxylase
+  KGEJJG_00838            ACT domain-containing protein
+  KGEJJG_00839            UPF0210 protein HMPREF9200_0941
+  KGEJJG_00840            S-adenosyl-L-homocysteine hydrolase, NAD binding-like domain protein
+  KGEJJG_00841            Glycerol dehydrogenase
+  KGEJJG_00842   <<<HIT   Peptidase family T4
+  KGEJJG_00843            tRNA-Asn(gtt)
+  KGEJJG_00844            tRNA-Glu(ttc)
+==================================================================
+MEGAHIT-MetaBAT2Refined-SRS143509.15|LEHJNG_00857
+  LEHJNG_00856            hypothetical protein
+  LEHJNG_00857   <<<HIT   P1 family peptidase
+  LEHJNG_00858            tRNA-Asn(gtt)
+==================================================================
+MEGAHIT-MetaBAT2Refined-SRS143529.18|PCLCNA_01021
+  PCLCNA_01013            Multifunctional fusion protein
+  PCLCNA_01014            tRNA-Leu(caa)
+  PCLCNA_01015            tRNA-Leu(gag)
+  PCLCNA_01016            Prealbumin-like fold domain-containing protein
+  PCLCNA_01017            Prealbumin-like fold domain-containing protein
+  PCLCNA_01018            hypothetical protein
+  PCLCNA_01019            dephospho-CoA kinase
+  PCLCNA_01020            DNA polymerase I
+  PCLCNA_01021   <<<HIT   P1 family peptidase
+  PCLCNA_01022            6S / SsrS RNA
+  PCLCNA_01023            YebC/PmpR family DNA-binding transcriptional regulator
+  PCLCNA_01024            GGDEF domain-containing protein
+  PCLCNA_01025            hydroxylamine reductase
+  PCLCNA_01026            2-hydroxyacyl-CoA dehydratase
+  PCLCNA_01027            putative multidrug resistance protein NorM
+  PCLCNA_01028            Bacterial RNase P class A
+  PCLCNA_01029            Nif3-like dinuclear metal center hexameric protein
