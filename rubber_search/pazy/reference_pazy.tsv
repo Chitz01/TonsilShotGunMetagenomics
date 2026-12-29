@@ -1,0 +1,486 @@
+pazy_id	name	substrates	uniprot	organism	length	alphafold_url
+1	IsPETase	PEF+PET	A0A0K8P6T7	None	290	https://alphafold.ebi.ac.uk/entry/A0A0K8P6T7
+2	PET5	PET	R4YKL9	None	310	https://alphafold.ebi.ac.uk/entry/R4YKL9
+3	PET6	PET	A0A1Z2SIQ1	None	298	https://alphafold.ebi.ac.uk/entry/A0A1Z2SIQ1
+4	PET12	PET	A0A0G3BI90	None	298	https://alphafold.ebi.ac.uk/entry/A0A0G3BI90
+5	PLE628	PBAT+PET	PAZY5	None	307	
+6	PLE629	PBAT+PET	PAZY6	None	316	
+7	PpCutA	PET	E9KJL1	None	302	https://alphafold.ebi.ac.uk/entry/E9KJL1
+9	PE-H	PET+PUR	A0A1H6AD45	None	304	https://alphafold.ebi.ac.uk/entry/A0A1H6AD45
+10	PmC	PET	A4Y035	None	258	https://alphafold.ebi.ac.uk/entry/A4Y035
+11	Mors1	PBS+PEF+PET+PHA+PLA+PUR	P19833	None	319	https://alphafold.ebi.ac.uk/entry/P19833
+12	PpEst	PBAT	W6R2Y2	None	201	https://alphafold.ebi.ac.uk/entry/W6R2Y2
+13	MG8	PET	PAZY13	None	307	
+14	EstB	PET	A0ABY3Q520	None	218	https://alphafold.ebi.ac.uk/entry/A0ABY3Q520
+15	RgPETase	PET	A0A1W6L588	None	292	https://alphafold.ebi.ac.uk/entry/A0A1W6L588
+16	LCC	PC+PEF+PET+PUR	G9BY57	None	293	https://alphafold.ebi.ac.uk/entry/G9BY57
+17	BhrPETase	PC+PET	A0A2H5Z9R5	None	293	https://alphafold.ebi.ac.uk/entry/A0A2H5Z9R5
+18	Cut190	PET	W0TJ64	None	304	https://alphafold.ebi.ac.uk/entry/W0TJ64
+19	TfH	PBAT+PC+PEF+PET+PLA	Q6A0I4	None	301	https://alphafold.ebi.ac.uk/entry/Q6A0I4
+20	BTA-2	PET	Q6A0I3	None	301	https://alphafold.ebi.ac.uk/entry/Q6A0I3
+21	Thf42_Cut1	PET	Q6A0I4	None	262	https://alphafold.ebi.ac.uk/entry/Q6A0I4
+23	Tfu_0882	PET+PLA	Q47RJ7	None	319	https://alphafold.ebi.ac.uk/entry/Q47RJ7
+24	TfCut1	PET	E5BBQ2	None	319	https://alphafold.ebi.ac.uk/entry/E5BBQ2
+25	TfCut2	PEF+PET+PUR	Q6A0I4	None	262	https://alphafold.ebi.ac.uk/entry/Q6A0I4
+30	Tcur_1278	PET+PUR	D1A9G5	None	289	https://alphafold.ebi.ac.uk/entry/D1A9G5
+31	Tcur0390	PET+PUR	D1A2H1	None	292	https://alphafold.ebi.ac.uk/entry/D1A2H1
+32	Thh_Est	PET+PLA	H6WX58	None	262	https://alphafold.ebi.ac.uk/entry/H6WX58
+33	Est1	PBAT+PBS+PET+PLA	D4Q9N1	None	296	https://alphafold.ebi.ac.uk/entry/D4Q9N1
+34	Tha_Cut1	PET	PAZY34	None	262	
+35	Est119	PBAT+PBS+PET+PLA	F7IX06	None	300	https://alphafold.ebi.ac.uk/entry/F7IX06
+36	BsEstB	PET	D7R6G8	None	489	https://alphafold.ebi.ac.uk/entry/D7R6G8
+37	PHL-7	PC+PEF+PET	PAZY37	None	259	
+38	PET27	PET+PUR	PAZY38	None	364	
+39	PET30	PET+PUR	A0A0C1F4U8	None	366	https://alphafold.ebi.ac.uk/entry/A0A0C1F4U8
+40	PET2	PET	C3RYL0	None	308	https://alphafold.ebi.ac.uk/entry/C3RYL0
+41	PET46	PET	A0A497NK85	None	262	https://alphafold.ebi.ac.uk/entry/A0A497NK85
+42	CalB	PC+PET+PUR	P41365	None	342	https://alphafold.ebi.ac.uk/entry/P41365
+43	FsC	PA+PET	P00590	None	230	https://alphafold.ebi.ac.uk/entry/P00590
+44	HiC	PBAT+PEF+PET	A0A075B5G4	None	194	https://alphafold.ebi.ac.uk/entry/A0A075B5G4
+46	PudA	PLA+PUR	Q9WX47	None	548	https://alphafold.ebi.ac.uk/entry/Q9WX47
+47	LipasePueA	PUR	Q9X3C0	None	617	https://alphafold.ebi.ac.uk/entry/Q9X3C0
+48	LipasePueB	PUR	Q9R9H2	None	567	https://alphafold.ebi.ac.uk/entry/Q9R9H2
+49	EsterasePulA	PUR	Q9LAB9	None	451	https://alphafold.ebi.ac.uk/entry/Q9LAB9
+50	PueA	PUR	Q4KBS6	None	617	https://alphafold.ebi.ac.uk/entry/Q4KBS6
+51	PueB	PUR	Q4KBS3	None	561	https://alphafold.ebi.ac.uk/entry/Q4KBS3
+54	NylA	PA	P13397	None	493	https://alphafold.ebi.ac.uk/entry/P13397
+59	NylA	PA	P13398	None	493	https://alphafold.ebi.ac.uk/entry/P13398
+60	NylB	PA	P07061	None	392	https://alphafold.ebi.ac.uk/entry/P07061
+61	NylC	PA	Q79F77	None	355	https://alphafold.ebi.ac.uk/entry/Q79F77
+62	NylC	PA	Q1EPR5	None	355	https://alphafold.ebi.ac.uk/entry/Q1EPR5
+63	NylC	PA	Q1EPR4	None	355	https://alphafold.ebi.ac.uk/entry/Q1EPR4
+65	Aryl_Acylamidase	PA	Q5YVW2	None	479	https://alphafold.ebi.ac.uk/entry/Q5YVW2
+69	PLAase_II	PLA	B0FLR6	None	241	https://alphafold.ebi.ac.uk/entry/B0FLR6
+70	PLAase_III	PLA	B0FY08	None	176	https://alphafold.ebi.ac.uk/entry/B0FY08
+71	PLaA	PBS+PLA	Q83VD0	None	201	https://alphafold.ebi.ac.uk/entry/Q83VD0
+74	Esterase	PHA+PLA	Q0VLQ1	None	305	https://alphafold.ebi.ac.uk/entry/Q0VLQ1
+75	Esterase	PLA	Q6N9M9	None	295	https://alphafold.ebi.ac.uk/entry/Q6N9M9
+76	Subtilisin_Savinase	PLA	P29600	None	269	https://alphafold.ebi.ac.uk/entry/P29600
+79	Subtilisin_Carlsberg	PLA	P00780	None	379	https://alphafold.ebi.ac.uk/entry/P00780
+81	LP175	PLA	A0A291HVH1	None	385	https://alphafold.ebi.ac.uk/entry/A0A291HVH1
+82	MGS0109	PLA	T1W006	None	314	https://alphafold.ebi.ac.uk/entry/T1W006
+83	MGS0010	PLA	W0M2H4	None	414	https://alphafold.ebi.ac.uk/entry/W0M2H4
+84	MGS0105	PLA	T1W153	None	390	https://alphafold.ebi.ac.uk/entry/T1W153
+85	MGS0084	PLA	A0A0G3FL20	None	411	https://alphafold.ebi.ac.uk/entry/A0A0G3FL20
+86	MGS0156	PLA	A0A0G3FEJ8	None	421	https://alphafold.ebi.ac.uk/entry/A0A0G3FEJ8
+87	GEN0105	PHA+PLA	A0A0G3FJ39	None	322	https://alphafold.ebi.ac.uk/entry/A0A0G3FJ39
+88	PlaM4	PBS+PHA+PLA	A4UZ10	None	431	https://alphafold.ebi.ac.uk/entry/A4UZ10
+90	PlaM7	PBS+PHA+PLA	A4UZ12	None	283	https://alphafold.ebi.ac.uk/entry/A4UZ12
+92	PlaM9	PBS+PLA	A4UZ14	None	338	https://alphafold.ebi.ac.uk/entry/A4UZ14
+93	Proteinase_K	PLA	P06873	None	384	https://alphafold.ebi.ac.uk/entry/P06873
+94	CutL1	PBS+PLA	P52956	None	213	https://alphafold.ebi.ac.uk/entry/P52956
+95	Cutinase	PBS+PHA+PLA	Q874E9	None	239	https://alphafold.ebi.ac.uk/entry/Q874E9
+96	CfCLE	PBAT+PBS+PLA	A0A0P0ZE81	None	239	https://alphafold.ebi.ac.uk/entry/A0A0P0ZE81
+97	CmCut1	PBS+PLA	A0A060N5H2	None	226	https://alphafold.ebi.ac.uk/entry/A0A060N5H2
+98	PCLE	PBAT+PBS+PLA	A0A060N399	None	227	https://alphafold.ebi.ac.uk/entry/A0A060N399
+99	PaE	PBS+PLA	S6BC01	None	224	https://alphafold.ebi.ac.uk/entry/S6BC01
+100	PhaZ1	PHA	Q0KCI0	None	419	https://alphafold.ebi.ac.uk/entry/Q0KCI0
+105	PhaZd1	PHA	Q0JZG9	None	362	https://alphafold.ebi.ac.uk/entry/Q0JZG9
+106	PhaZd2	PHA	Q0JYJ1	None	365	https://alphafold.ebi.ac.uk/entry/Q0JYJ1
+107	PhaY1	PHA	Q0K9H3	None	718	https://alphafold.ebi.ac.uk/entry/Q0K9H3
+108	PhaY2	PHA	Q0KBZ6	None	293	https://alphafold.ebi.ac.uk/entry/Q0KBZ6
+109	PhaZAfa	PHA	P94146	None	635	https://alphafold.ebi.ac.uk/entry/P94146
+110	PhaZ7	PHA	Q939Q9	None	380	https://alphafold.ebi.ac.uk/entry/Q939Q9
+111	PhaZ5	PHA	Q51871	None	433	https://alphafold.ebi.ac.uk/entry/Q51871
+112	PhaZst	PHA	O82950	None	576	https://alphafold.ebi.ac.uk/entry/O82950
+113	PhaZCac	PHA	A0A7T4K057	None	734	https://alphafold.ebi.ac.uk/entry/A0A7T4K057
+115	PHB_depolymerase	PHA	B2NHN2	None	339	https://alphafold.ebi.ac.uk/entry/B2NHN2
+116	PBATHRf	PBAT+PBS+PET	A0A7I8E2Z4	None	216	https://alphafold.ebi.ac.uk/entry/A0A7I8E2Z4
+117	Chath_Est1	PBAT	PAZY117	None	520	
+119	PFL1	PBAT	PAZY119	None	402	
+120	Cbotu_EstA	PBAT+PET	PAZY120	None	452	
+121	Cbotu_EstB	PBAT	PAZY121	None	400	
+122	PBATHBp	PBAT	A0A1E1FNX8	None	215	https://alphafold.ebi.ac.uk/entry/A0A1E1FNX8
+123	LCP_STRK3	NR	Q3L8N0	None	407	https://alphafold.ebi.ac.uk/entry/Q3L8N0
+124	RoxA	NR	Q7X0P3	None	678	https://alphafold.ebi.ac.uk/entry/Q7X0P3
+125	RoxB	NR	A0A1S6Q8F9	None	681	https://alphafold.ebi.ac.uk/entry/A0A1S6Q8F9
+126	LatA	NR	A0A0M4UPQ3	None	679	https://alphafold.ebi.ac.uk/entry/A0A0M4UPQ3
+129	Lcp1	NR	PAZY129	None	406	
+130	Lcp2	NR	PAZY130	None	402	
+131	Lcp3	NR	PAZY131	None	399	
+132	101	PET	PAZY132	None	302	
+133	102	PET	PAZY133	None	297	
+134	202	PET	PAZY134	None	380	
+135	204	PET	PAZY135	None	242	
+136	211	PET	PAZY136	None	264	
+137	214	PET	PAZY137	None	240	
+138	301	PET	PAZY138	None	211	
+139	305	PET	PAZY139	None	232	
+140	307	PET	PAZY140	None	178	
+141	403	PET	A0A3L8BW54	None	284	https://alphafold.ebi.ac.uk/entry/A0A3L8BW54
+142	405	PET	A0A0N0MY27	None	275	https://alphafold.ebi.ac.uk/entry/A0A0N0MY27
+143	406	PET	A0A1E4LW26	None	305	https://alphafold.ebi.ac.uk/entry/A0A1E4LW26
+144	407	PET	PAZY144	None	393	
+145	409	PET	A0A3L8BDT3	None	269	https://alphafold.ebi.ac.uk/entry/A0A3L8BDT3
+146	412	PET	PAZY146	None	283	
+147	503	PET	E9UPM2	None	259	https://alphafold.ebi.ac.uk/entry/E9UPM2
+148	CtPl	PET	PAZY148	None	270	
+149	606	PET	A0A1T4KK94	None	263	https://alphafold.ebi.ac.uk/entry/A0A1T4KK94
+150	607-Nsp	PET	A0A0N0NEY5	None	310	https://alphafold.ebi.ac.uk/entry/A0A0N0NEY5
+151	611	PET	A0A1I6NU60	None	261	https://alphafold.ebi.ac.uk/entry/A0A1I6NU60
+152	701	PET	PAZY152	None	262	
+153	702	PET	Q6A0I4	None	263	https://alphafold.ebi.ac.uk/entry/Q6A0I4
+154	711	PET	PAZY154	None	261	
+155	UMG-SP-1	PA+PUR	PAZY155	None	438	
+156	UMG-SP-2	PA+PUR	PAZY156	None	439	
+157	UMG-SP-3	PA+PUR	PAZY157	None	439	
+171	PHL-2	PET	PAZY171	None	260	
+172	PHL-1	PET	PAZY172	None	260	
+173	PHL-3	PET	PAZY173	None	259	
+174	PHL-4	PET	PAZY174	None	257	
+175	PHL-5	PET	PAZY175	None	257	
+176	PHL-6	PET	PAZY176	None	257	
+177	Sub1	PET	A0A5P3LVN0	None	186	https://alphafold.ebi.ac.uk/entry/A0A5P3LVN0
+178	RgCut-2	PET	A0A1W6L438	None	279	https://alphafold.ebi.ac.uk/entry/A0A1W6L438
+179	PsCut	PET	A0A078MGG8	None	302	https://alphafold.ebi.ac.uk/entry/A0A078MGG8
+180	PbauzCut	PET	A0A031MKR8	None	302	https://alphafold.ebi.ac.uk/entry/A0A031MKR8
+182	FoCut5a	PET	X0BTD8	None	230	https://alphafold.ebi.ac.uk/entry/X0BTD8
+183	MRCUT1	PET	V2XFA5	None	203	https://alphafold.ebi.ac.uk/entry/V2XFA5
+184	PET1	PBS+PET+PHA+PLA+PUR	E8U721	None	315	https://alphafold.ebi.ac.uk/entry/E8U721
+185	SM14est	PET	A0A679PDB4	None	284	https://alphafold.ebi.ac.uk/entry/A0A679PDB4
+186	IS10	PLA	PAZY186	None	314	
+187	IS11	PLA	PAZY187	None	455	
+188	IS12	PLA	PAZY188	None	318	
+191	Lcp1VH2	NR	H6N162	None	407	https://alphafold.ebi.ac.uk/entry/H6N162
+195	BurPL	PET	A0A1F4JXW8	None	426	https://alphafold.ebi.ac.uk/entry/A0A1F4JXW8
+196	PET40	PET+PUR	PAZY196	None	263	
+197	PbsA	PBS+PET	Q8RR62	None	304	https://alphafold.ebi.ac.uk/entry/Q8RR62
+199	FSC	PBS+PLA	PAZY199	None	230	
+200	Hfor_PE-H	PET+PUR	A0A1I6BKY1	None	304	https://alphafold.ebi.ac.uk/entry/A0A1I6BKY1
+201	PaCut	PET	PAZY201	None	298	
+207	Tcca	PBAT	L0EF70	None	508	https://alphafold.ebi.ac.uk/entry/L0EF70
+209	Lip4_120	PET	PAZY209	None	417	
+210	Est8_89	PET	A0A090KQ36	None	266	https://alphafold.ebi.ac.uk/entry/A0A090KQ36
+211	Est11_32	PET	PAZY211	None	256	
+212	Est18_23	PET	PAZY212	None	491	
+213	Ces19_14	PET	A0A090IVG8	None	240	https://alphafold.ebi.ac.uk/entry/A0A090IVG8
+214	Ces39_5	PET	PAZY214	None	249	
+215	CaPETase	PET	A0A1M7II12	None	299	https://alphafold.ebi.ac.uk/entry/A0A1M7II12
+216	CE_Ubrb	PC	PAZY216		295	
+217	TtA	PA	A0A840PF83	None	471	https://alphafold.ebi.ac.uk/entry/A0A840PF83
+218	M-NylC	PA	PAZY218	None	340	
+219	Nc-NylC	PA	A0A7W8QII1	None	344	https://alphafold.ebi.ac.uk/entry/A0A7W8QII1
+220	GatA	PA	PAZY220	None	490	
+221	OoH	PA	C9K4Z3	None	479	https://alphafold.ebi.ac.uk/entry/C9K4Z3
+222	ReU	PA	PAZY222	None	472	
+223	HG-2	PET	A0A413UCA3	None	259	https://alphafold.ebi.ac.uk/entry/A0A413UCA3
+224	HG-3	PET	PAZY224	None	270	
+225	HG-4	PET	A0A150JTB6	None	254	https://alphafold.ebi.ac.uk/entry/A0A150JTB6
+226	HG-5	PET	PAZY226	None	313	
+227	jmPE13	PBAT+PET	PAZY227	None	273	
+228	jmPE14	PBAT+PET	PAZY228	None	271	
+230	TaC	PET	PAZY230	None	228	
+231	DmC	PET	A0A9P9DYB3	None	238	https://alphafold.ebi.ac.uk/entry/A0A9P9DYB3
+232	RtC	PET	PAZY232	None	231	
+233	BaCut1	PBAT+PUR	A0AB38ZML8	None	222	https://alphafold.ebi.ac.uk/entry/A0AB38ZML8
+235	LipMRD9	PET	PAZY235	None	215	
+236	dsPETase01	PET	PAZY236	None	287	
+237	dsPETase05	PET	PAZY237	None	301	
+238	dsPETase06	PET	PAZY238	None	292	
+240	Dkca1	PET	PAZY240	None	462	
+241	PpPETase	PET	PAZY241	None	298	
+242	ScPETase	PET	A0A514JZP5	None	300	https://alphafold.ebi.ac.uk/entry/A0A514JZP5
+243	HGMP01	PET	PAZY243		275	
+244	PD3	PET	PAZY244	None	352	
+245	TvgC	PA	A0A162M3R4	None	326	https://alphafold.ebi.ac.uk/entry/A0A162M3R4
+246	NylC1	PA	PAZY246	None	357	
+247	NylC2	PA	PAZY247	None	339	
+248	NylC5	PA	PAZY248	None	364	
+249	PA4-degrading_enzyme	PA	PAZY249	None	716	
+253	TGL	PLA	PAZY253	None	213	
+254	PAM	PLA	A0A0U5AS91	None	386	https://alphafold.ebi.ac.uk/entry/A0A0U5AS91
+255	GatA250	PUR	PAZY255		495	
+256	APET-5	PET	PAZY256	None	278	
+257	KbPETase	PET	A0ABS4TKU6	None	254	https://alphafold.ebi.ac.uk/entry/A0ABS4TKU6
+258	APET-15	PET	PAZY258	None	259	
+259	APET-17	PET	PAZY259	None	263	
+260	APET-19	PET	A0A3D9SRH8	None	254	https://alphafold.ebi.ac.uk/entry/A0A3D9SRH8
+261	APET-20	PET	PAZY261	None	267	
+262	APET-23	PET	PAZY262	None	326	
+263	APET-24	PET	PAZY263	None	248	
+264	APET-25	PET	PAZY264	None	256	
+265	APET-26	PET	A0A919PNJ3	None	242	https://alphafold.ebi.ac.uk/entry/A0A919PNJ3
+266	APET-27	PET	A0A2P4EQG9	None	253	https://alphafold.ebi.ac.uk/entry/A0A2P4EQG9
+267	APET-28	PET	PAZY267	None	244	
+268	APET-29	PET	PAZY268	None	276	
+269	APET-32	PET	PAZY269	None	263	
+270	Mipa-P	PET	A0A1H3QT72	None	294	https://alphafold.ebi.ac.uk/entry/A0A1H3QT72
+271	1628	PET	A0A1H3K3E8	None	463	https://alphafold.ebi.ac.uk/entry/A0A1H3K3E8
+272	1611	PET	PAZY272	None	465	
+273	1625	PET	PAZY273	None	468	
+274	1603	PET	PAZY274	None	465	
+275	1663	PET	PAZY275	None	289	
+276	Kubu-P	PET	A0A3E0H050	None	288	https://alphafold.ebi.ac.uk/entry/A0A3E0H050
+277	1538	PET	PAZY277	None	472	
+278	1465	PET	PAZY278	None	415	
+279	1621	PET	A0A1C4XDC9	None	465	https://alphafold.ebi.ac.uk/entry/A0A1C4XDC9
+280	1617	PET	I0L7L7	None	465	https://alphafold.ebi.ac.uk/entry/I0L7L7
+281	1534	PET	PAZY281	None	469	
+282	1489	PET	PAZY282	None	447	
+283	1521	PET	PAZY283	None	443	
+284	1525	PET	PAZY284	None	444	
+285	1468	PET	A0A4R4PH12	None	444	https://alphafold.ebi.ac.uk/entry/A0A4R4PH12
+286	1507	PET	PAZY286	None	275	
+287	1491	PET	PAZY287	None	455	
+288	1821	PET	PAZY288	None	378	
+289	1477	PET	PAZY289	None	315	
+290	1482	PET	PAZY290	None	413	
+291	1522	PET	PAZY291	None	276	
+292	1546	PET	A0A9X0I4X4	None	448	https://alphafold.ebi.ac.uk/entry/A0A9X0I4X4
+293	385	PET	PAZY293	None	272	
+294	1642	PET	A0A5C4QSJ8	None	465	https://alphafold.ebi.ac.uk/entry/A0A5C4QSJ8
+295	917	PET	PAZY295	None	297	
+296	1537	PET	PAZY296	None	425	
+297	1519	PET	PAZY297	None	426	
+298	1678	PET	A0A0F0GA73	None	424	https://alphafold.ebi.ac.uk/entry/A0A0F0GA73
+299	1496	PET	PAZY299	None	304	
+300	1169	PET	A0A1B2HNS7	None	276	https://alphafold.ebi.ac.uk/entry/A0A1B2HNS7
+301	1637	PET	A0A4Q7UDQ3	None	462	https://alphafold.ebi.ac.uk/entry/A0A4Q7UDQ3
+302	1463	PET	PAZY302	None	265	
+303	1545	PET	PAZY303	None	467	
+304	554	PET	PAZY304	None	309	
+305	1573	PET	A0A316HUR8	None	422	https://alphafold.ebi.ac.uk/entry/A0A316HUR8
+306	1654	PET	PAZY306	None	418	
+307	1555	PET	PAZY307	None	348	
+308	1591	PET	A0A1C4XD55	None	463	https://alphafold.ebi.ac.uk/entry/A0A1C4XD55
+309	1620	PET	PAZY309	None	461	
+310	1240	PET	A0A0L6CLF9	None	303	https://alphafold.ebi.ac.uk/entry/A0A0L6CLF9
+311	1594	PET	PAZY311	None	463	
+312	1457	PET	PAZY312	None	302	
+313	247	PET	PAZY313	None	288	
+314	1641	PET	PAZY314	None	460	
+315	1309	PET	A0A543A134	None	286	https://alphafold.ebi.ac.uk/entry/A0A543A134
+316	414	PET	A0A3N2H5C7	None	289	https://alphafold.ebi.ac.uk/entry/A0A3N2H5C7
+317	1506	PET	A0A1W1ZJY9	None	436	https://alphafold.ebi.ac.uk/entry/A0A1W1ZJY9
+318	1493	PET	PAZY318	None	454	
+319	1395	PET	A0A4Q7KGM3	None	288	https://alphafold.ebi.ac.uk/entry/A0A4Q7KGM3
+320	1478	PET	PAZY320	None	331	
+321	1571	PET	PAZY321	None	329	
+322	169	PET	PAZY322	None	308	
+323	1638	PET	PAZY323	None	277	
+324	1868	PET	PAZY324	None	436	
+325	1718	PET	PAZY325	None	337	
+326	401	PET	PAZY326	None	296	
+327	1392	PET	PAZY327	None	287	
+328	486	PET	A0A420F8B0	None	300	https://alphafold.ebi.ac.uk/entry/A0A420F8B0
+329	1424	PET	PAZY329	None	316	
+330	1475	PET	PAZY330	None	375	
+331	282	PET	PAZY331	None	299	
+332	1635	PET	PAZY332	None	487	
+333	1228	PET	PAZY333	None	281	
+334	1876	PET	A0A101UPP1	None	423	https://alphafold.ebi.ac.uk/entry/A0A101UPP1
+335	1340	PET	A0A2P4UJS9	None	298	https://alphafold.ebi.ac.uk/entry/A0A2P4UJS9
+336	191	PET	PAZY336	None	316	
+337	PC3	PET	A0A1H6C9P0	None	292	https://alphafold.ebi.ac.uk/entry/A0A1H6C9P0
+338	PC4	PET	A0A3R9F716	None	309	https://alphafold.ebi.ac.uk/entry/A0A3R9F716
+339	PC5	PET	A0A1Q9LLU8	None	307	https://alphafold.ebi.ac.uk/entry/A0A1Q9LLU8
+340	PC6	PET	A0A147KJY8	None	300	https://alphafold.ebi.ac.uk/entry/A0A147KJY8
+341	PC8	PET	PAZY341	None	303	
+343	Nyl04	PA	A0A138ZXG5	None	366	https://alphafold.ebi.ac.uk/entry/A0A138ZXG5
+344	Nyl10	PA	A0A1M5P6R3	None	285	https://alphafold.ebi.ac.uk/entry/A0A1M5P6R3
+345	Nyl11	PA	A0A1M5ZAZ5	None	343	https://alphafold.ebi.ac.uk/entry/A0A1M5ZAZ5
+346	Nyl12	PA	A0A1Q3SHB0	None	328	https://alphafold.ebi.ac.uk/entry/A0A1Q3SHB0
+347	Nyl13	PA	A0A1Q9YJX4	None	324	https://alphafold.ebi.ac.uk/entry/A0A1Q9YJX4
+348	Nyl14	PA	A0A1Y4BJH4	None	335	https://alphafold.ebi.ac.uk/entry/A0A1Y4BJH4
+349	Nyl16	PA	A0A225M899	None	335	https://alphafold.ebi.ac.uk/entry/A0A225M899
+350	Nyl18	PA	A0A2E3XQJ6	None	328	https://alphafold.ebi.ac.uk/entry/A0A2E3XQJ6
+351	Nyl25	PA	A0A2T2X6B9	None	325	https://alphafold.ebi.ac.uk/entry/A0A2T2X6B9
+352	Nyl29	PA	A0A315R6Z8	None	302	https://alphafold.ebi.ac.uk/entry/A0A315R6Z8
+353	Nyl30	PA	PAZY353	None	325	
+354	Nyl32	PA	A0A351YZM4	None	328	https://alphafold.ebi.ac.uk/entry/A0A351YZM4
+355	Nyl34	PA	A0A368EC02	None	304	https://alphafold.ebi.ac.uk/entry/A0A368EC02
+356	Nyl37	PA	A0A3D1YDR8	None	311	https://alphafold.ebi.ac.uk/entry/A0A3D1YDR8
+357	Nyl39	PA	A0A3D4HM79	None	314	https://alphafold.ebi.ac.uk/entry/A0A3D4HM79
+358	Nyl40	PA	A0A3M1X2K7	None	322	https://alphafold.ebi.ac.uk/entry/A0A3M1X2K7
+359	Nyl44	PA	A0A432H965	None	326	https://alphafold.ebi.ac.uk/entry/A0A432H965
+360	Nyl45	PA	PAZY360	None	325	
+361	Nyl47	PA	A0A4R0IDB8	None	287	https://alphafold.ebi.ac.uk/entry/A0A4R0IDB8
+362	Nyl50	PA	A0A522DD61	None	305	https://alphafold.ebi.ac.uk/entry/A0A522DD61
+363	Nyl54	PA	A0A5M3WI68	None	313	https://alphafold.ebi.ac.uk/entry/A0A5M3WI68
+364	Nyl57	PA	A0A661XAJ6	None	315	https://alphafold.ebi.ac.uk/entry/A0A661XAJ6
+365	Nyl58	PA	A0A6A7M915	None	342	https://alphafold.ebi.ac.uk/entry/A0A6A7M915
+366	Nyl60	PA	A0A6I1QW75	None	325	https://alphafold.ebi.ac.uk/entry/A0A6I1QW75
+367	Nyl63	PA	A0A7C3G8G6	None	288	https://alphafold.ebi.ac.uk/entry/A0A7C3G8G6
+368	Nyl65	PA	A0A7C6SQZ1	None	318	https://alphafold.ebi.ac.uk/entry/A0A7C6SQZ1
+369	Nyl66	PA	A0A7C7DKE8	None	342	https://alphafold.ebi.ac.uk/entry/A0A7C7DKE8
+370	Nyl68	PA	A0A7V5VEC1	None	312	https://alphafold.ebi.ac.uk/entry/A0A7V5VEC1
+371	Nyl71	PA	A0A7V9NEU5	None	359	https://alphafold.ebi.ac.uk/entry/A0A7V9NEU5
+372	Nyl72	PA	A0A7W0NYQ1	None	292	https://alphafold.ebi.ac.uk/entry/A0A7W0NYQ1
+373	Nyl73	PA	A0A7X2NQM3	None	319	https://alphafold.ebi.ac.uk/entry/A0A7X2NQM3
+374	Nyl74	PA	A0A7X7N2B0	None	364	https://alphafold.ebi.ac.uk/entry/A0A7X7N2B0
+375	Nyl82	PA	I4C6Z0	None	334	https://alphafold.ebi.ac.uk/entry/I4C6Z0
+376	Nyl83	PA	M2Y524	None	361	https://alphafold.ebi.ac.uk/entry/M2Y524
+377	Nyl84	PA	Q73X82	None	347	https://alphafold.ebi.ac.uk/entry/Q73X82
+378	Nyl85	PA	R5FI29	None	302	https://alphafold.ebi.ac.uk/entry/R5FI29
+379	Nyl87	PA	U7UHN3	None	313	https://alphafold.ebi.ac.uk/entry/U7UHN3
+380	Nyl93	PA	A0A848L028	None	376	https://alphafold.ebi.ac.uk/entry/A0A848L028
+381	DP003	PET	C7QZV3	None	259	https://alphafold.ebi.ac.uk/entry/C7QZV3
+382	DP006	PET	PAZY382	None	263	
+383	DP007	PET	W7IW76	None	266	https://alphafold.ebi.ac.uk/entry/W7IW76
+384	DP008	PET	A0A4Q7L5W5	None	264	https://alphafold.ebi.ac.uk/entry/A0A4Q7L5W5
+385	DP016	PET	A0A6I4MG66	None	280	https://alphafold.ebi.ac.uk/entry/A0A6I4MG66
+386	DP017	PET	A0ABR7LG92	None	257	https://alphafold.ebi.ac.uk/entry/A0ABR7LG92
+387	DP021	PET	PAZY387	None	395	
+388	DP038	PET	PAZY388	None	266	
+389	DP039	PET	A0A1W6L7G8	None	267	https://alphafold.ebi.ac.uk/entry/A0A1W6L7G8
+390	DP040	PET	W7J542	None	269	https://alphafold.ebi.ac.uk/entry/W7J542
+391	DP043	PET	PAZY391	None	269	
+392	DP054	PET	A0A6I4W9J4	None	261	https://alphafold.ebi.ac.uk/entry/A0A6I4W9J4
+393	DP056	PET	PAZY393	None	263	
+394	DP057	PET	PAZY394	None	287	
+395	DP059	PET	PAZY395	None	392	
+396	DP061	PET	PAZY396	None	404	
+397	DP068	PET	PAZY397	None	420	
+398	DP078	PET	A0A7X0EU44	None	273	https://alphafold.ebi.ac.uk/entry/A0A7X0EU44
+399	DP080	PET	PAZY399	None	259	
+400	DP081	PET	PAZY400	None	425	
+401	DP082	PET	A0ABQ3Z6H3	None	259	https://alphafold.ebi.ac.uk/entry/A0ABQ3Z6H3
+402	DP084	PET	PAZY402	None	257	
+403	DP089	PET	PAZY403	None	257	
+404	DP090	PET	PAZY404	None	268	
+405	DP092	PET	A0A5N6AZJ9	None	417	https://alphafold.ebi.ac.uk/entry/A0A5N6AZJ9
+406	ESM006	PET	PAZY406	None	405	
+407	ESM010	PET	PAZY407	None	423	
+408	ESM012	PET	PAZY408	None	401	
+409	ESM021	PET	A0A941ALA2	None	398	https://alphafold.ebi.ac.uk/entry/A0A941ALA2
+410	ESM024	PET	PAZY410	None	432	
+411	ESM026	PET	PAZY411	None	416	
+412	ESM033	PET	A0A6V8KV47	None	380	https://alphafold.ebi.ac.uk/entry/A0A6V8KV47
+413	ESM035	PET	PAZY413	None	382	
+414	ESM038	PET	PAZY414	None	417	
+415	ESM043	PET	PAZY415	None	402	
+416	ESM045	PET	PAZY416	None	256	
+417	ESM050	PET	PAZY417	None	244	
+418	ESM052	PET	PAZY418	None	417	
+419	ESM058	PET	A0A6V8KDL4	None	412	https://alphafold.ebi.ac.uk/entry/A0A6V8KDL4
+420	ESM059	PET	PAZY420	None	409	
+421	ESM060	PET	PAZY421	None	381	
+422	ESM061	PET	A0ABS0HAQ4	None	293	https://alphafold.ebi.ac.uk/entry/A0ABS0HAQ4
+423	ESM062	PET	A0A561VZY8	None	412	https://alphafold.ebi.ac.uk/entry/A0A561VZY8
+424	ESM064	PET	A0ABQ5R2R9	None	374	https://alphafold.ebi.ac.uk/entry/A0ABQ5R2R9
+425	ESM065	PET	PAZY425	None	270	
+426	ESM069	PET	PAZY426	None	408	
+427	ESM070	PET	PAZY427	None	400	
+428	ESM080	PET	A0A1C5JVZ6	None	419	https://alphafold.ebi.ac.uk/entry/A0A1C5JVZ6
+429	ESM081	PET	PAZY429	None	375	
+430	ESM082	PET	PAZY430	None	251	
+431	ESM084	PET	PAZY431	None	375	
+432	ESM090	PET	A0A917UAD8	None	251	https://alphafold.ebi.ac.uk/entry/A0A917UAD8
+433	ESM093	PET	A0A919PGK4	None	251	https://alphafold.ebi.ac.uk/entry/A0A919PGK4
+434	ESM096	PET	PAZY434	None	273	
+435	ESM097	PET	A0A9W6KVP5	None	400	https://alphafold.ebi.ac.uk/entry/A0A9W6KVP5
+436	ESM101	PET	PAZY436	None	420	
+437	ESM121	PET	PAZY437	None	337	
+438	ESM128	PET	PAZY438	None	256	
+439	ESM130	PET	PAZY439	None	416	
+440	ESM136	PET	PAZY440	None	397	
+441	ESM139	PET	PAZY441	None	313	
+442	ESM140	PET	PAZY442	None	260	
+443	ESM144	PET	A0A8J3NIL5	None	251	https://alphafold.ebi.ac.uk/entry/A0A8J3NIL5
+444	ESM156	PET	A0A919NVN0	None	262	https://alphafold.ebi.ac.uk/entry/A0A919NVN0
+445	ESM157	PET	A0A317D8W8	None	275	https://alphafold.ebi.ac.uk/entry/A0A317D8W8
+446	ESM159	PET	A0A8J3Q2S4	None	257	https://alphafold.ebi.ac.uk/entry/A0A8J3Q2S4
+447	ESM160	PET	A0A239PER3	None	256	https://alphafold.ebi.ac.uk/entry/A0A239PER3
+448	ESM167	PET	A0A1H5ATK4	None	260	https://alphafold.ebi.ac.uk/entry/A0A1H5ATK4
+449	ESM169	PET	PAZY449	None	266	
+450	ESM173	PET	PAZY450	None	414	
+451	ESM177	PET	A0A8J3LA20	None	251	https://alphafold.ebi.ac.uk/entry/A0A8J3LA20
+452	ESM186	PET	A0A1I4Q7B4	None	277	https://alphafold.ebi.ac.uk/entry/A0A1I4Q7B4
+453	TEP010	PET	PAZY453	None	409	
+454	TEP014	PET	PAZY454	None	261	
+455	TEP024	PET	PAZY455	None	402	
+456	TEP037	PET	PAZY456	None	259	
+457	TEP041	PET	PAZY457	None	266	
+458	TEP054	PET	PAZY458	None	421	
+459	TEP061	PET	PAZY459	None	256	
+460	TEP067	PET	PAZY460	None	279	
+461	TEP083	PET	PAZY461	None	291	
+462	TEP091	PET	PAZY462	None	255	
+463	TEP092	PET	A0ABQ4E7M7	None	414	https://alphafold.ebi.ac.uk/entry/A0ABQ4E7M7
+464	TEP097	PET	A0A243SAH7	None	402	https://alphafold.ebi.ac.uk/entry/A0A243SAH7
+465	TEP101	PET	PAZY465	None	272	
+466	TEP102	PET	PAZY466	None	402	
+467	TEP103	PET	PAZY467	None	248	
+468	TEP105	PET	A0A5M7BCA1	None	261	https://alphafold.ebi.ac.uk/entry/A0A5M7BCA1
+469	TEP109	PET	A0ABS4TWQ7	None	261	https://alphafold.ebi.ac.uk/entry/A0ABS4TWQ7
+470	TEP111	PET	PAZY470	None	411	
+471	TEP114	PET	PAZY471	None	377	
+472	TEP163	PET	PAZY472	None	392	
+473	TEP164	PET	PAZY473	None	403	
+474	TEP165	PET	PAZY474	None	391	
+475	TEP168	PET	PAZY475	None	414	
+476	TEP178	PET	A0ABV8LVF2	None	257	https://alphafold.ebi.ac.uk/entry/A0ABV8LVF2
+477	TEP181	PET	PAZY477	None	412	
+478	TEP189	PET	PAZY478	None	242	
+479	TEP194	PET	PAZY479	None	261	
+480	KaPETase	PET	A0A1W2FU08	None	286	https://alphafold.ebi.ac.uk/entry/A0A1W2FU08
+481	Sis	PET	PAZY481		282	
+482	NylB_	PA	P07062	None	392	https://alphafold.ebi.ac.uk/entry/P07062
+483	DIEGO	PET	PAZY483	None	293	
+484	TA21	PET+PLA	PAZY484	None	352	
+485	TA26	PET	PAZY485	None	321	
+486	TA29	PET+PLA	PAZY486	None	296	
+487	JW44_1708	PBAT+PHA+PLA+PUR	PAZY487	None	204	
+488	JW45_1534	PBAT+PHA+PLA+PUR	PAZY488	None	417	
+489	GuaPA	PET	PAZY489	None	299	
+490	HP	PBS+PHA	PAZY490	None	280	
+491	pQR3139	PUR	PAZY491	None	476	
+492	pQR3141	PUR	PAZY492	None	491	
+493	pQR3144	PUR	PAZY493	None	473	
+494	E4	PET	A0A4P1LYH5	None	191	https://alphafold.ebi.ac.uk/entry/A0A4P1LYH5
+495	PET93	PET	PAZY495	None	434	
+496	PET94	PET	PAZY496	None	408	
+497	BsMPPE	PC	A0A063XDV7	None	286	https://alphafold.ebi.ac.uk/entry/A0A063XDV7
+498	porcine_pancreatic_lipase	PC	P00591	None	438	https://alphafold.ebi.ac.uk/entry/P00591
+499	CRL	PC	P20261	None	549	https://alphafold.ebi.ac.uk/entry/P20261
+500	CCPUR1	PA+PUR	A0A841K7K4	None	475	https://alphafold.ebi.ac.uk/entry/A0A841K7K4
+501	CCPUR2	PA+PUR	PAZY501	None	479	
+502	AMPUR6	PUR	PAZY502	None	475	
+503	CCPUR7	PUR	PAZY503	None	490	
+504	PMGPUR8	PUR	PAZY504	None	519	
+505	PMGPUR9	PUR	PAZY505	None	499	
+506	ABO_1197	PLA	Q0VQA3	None	318	https://alphafold.ebi.ac.uk/entry/Q0VQA3
+507	ABO_1251	PLA	Q0VQ49	None	505	https://alphafold.ebi.ac.uk/entry/Q0VQ49
+523	bbPET0069	PET	PAZY523	None	260	
+524	HaloPETase1	PET	PAZY524	None	289	
+525	HaloPETase2	PET	PAZY525	None	289	
+526	HaloPETase3	PET	PAZY526	None	290	
+527	HaloPETase4	PET	PAZY527	None	288	
+528	HaloPETase5	PET	PAZY528	None	305	
+529	HaloPETase6	PET	PAZY529	None	301	
+530	BhEstB	PET	PAZY530	None	486	
+531	LactoPETase	PET	A0A7D9N824	None	249	https://alphafold.ebi.ac.uk/entry/A0A7D9N824
+532	LipBv	PET	PAZY532	None	212	
+533	LipSh1	PET	PAZY533	None	766	
+534	LipSh2	PET	PAZY534	None	755	
+535	LipSh3	PET	PAZY535	None	755	
+536	SM0281	PET+PLA	Q92KS5	None	280	https://alphafold.ebi.ac.uk/entry/Q92KS5
+537	NmCut	PET	PAZY537	None	279	
+538	R75estA	PET	PAZY538	None	282	
+539	MTL	PUR	A0A506VA93	None	614	https://alphafold.ebi.ac.uk/entry/A0A506VA93
+540	Epux1	PUR	PAZY540	None	337	
+541	Epux2	PUR	PAZY541	None	416	
+542	urethanase-5	PUR	PAZY542	None	438	
+543	MhCulp3	PUR	PAZY543	None	217	
+544	LiP	PUR	Q60FD2	None	338	https://alphafold.ebi.ac.uk/entry/Q60FD2
+545	PSLA	PUR	PAZY545	None	474	
+546	PLI_131	PUR	PAZY546	None	476	
+547	PLI_132	PUR	PAZY547	None	474	
+548	PLI_133	PUR	PAZY548	None	476	
+549	PLI_135	PUR	PAZY549	None	617	
+550	PLI_137	PUR	PAZY550	None	470	
+551	Aes72	PUR	A0A1I2L9V0	None	297	https://alphafold.ebi.ac.uk/entry/A0A1I2L9V0
+554	u10	PUR	PAZY554	None	444	
+555	u11	PUR	A0A2A4B7C5	None	433	https://alphafold.ebi.ac.uk/entry/A0A2A4B7C5
+556	u13	PUR	PAZY556	None	442	
+557	u15	PUR	PAZY557	None	439	
+558	u16	PUR	PAZY558	None	439	
+559	u17	PUR	PAZY559	None	436	
+560	UHAM-Nyl2	PA	PAZY560	None	478	
+561	UHAM-Nyl13	PA	PAZY561	None	352	
+562	UHAM-Nyl17	PA	PAZY562	None	325	
+564	UHAM-Nyl24	PA	PAZY564	None	203	
+565	UHAM-Nyl26	PA	PAZY565	None	325	
+566	UHAM-Nyl27	PA	PAZY566	None	326	
+567	UHAM-Nyl28	PA	PAZY567	None	203	
+568	UHAM-Nyl29	PA	PAZY568	None	203	
