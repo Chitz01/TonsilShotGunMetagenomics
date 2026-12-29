@@ -1,0 +1,12 @@
+Corynebacterium            tonsil    6/23  samples   summed rel.abund    0.694%
+Arachnia                   tonsil    0/23  samples   summed rel.abund    0.000%
+Pseudopropionibacterium    tonsil    0/23  samples   summed rel.abund    0.000%
+Propionibacterium          tonsil    0/23  samples   summed rel.abund    0.000%
+Actinomyces                tonsil   23/23  samples   summed rel.abund   67.683%
+
+Corynebacterium            oral     75/96  samples   summed rel.abund  320.085%
+Arachnia                   oral     45/96  samples   summed rel.abund   36.743%
+Pseudopropionibacterium    oral      0/96  samples   summed rel.abund    0.000%
+Propionibacterium          oral      6/96  samples   summed rel.abund    0.147%
+Actinomyces                oral     93/96  samples   summed rel.abund  444.989%
+
