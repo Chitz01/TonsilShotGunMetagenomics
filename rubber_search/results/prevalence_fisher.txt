@@ -1,0 +1,4 @@
+NylA   tonsil  3.33%   oral  8.76%   OR  0.36   p = 0.0109
+NylB   tonsil  0.00%   oral  0.47%   OR  0.00   p = 1.0000
+NylC   tonsil  3.33%   oral  4.47%   OR  0.74   p = 0.6905
+DszA   tonsil  1.67%   oral  2.89%   OR  0.57   p = 0.4620

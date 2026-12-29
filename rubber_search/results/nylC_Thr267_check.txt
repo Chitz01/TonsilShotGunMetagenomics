@@ -1,0 +1,22 @@
+reference : NYLC_PAEUR|Nylon_polyamide|Q79F77
+ungapped length : 355  (NylC precursor should be ~355)
+residues 260-275 : PVTEAGNTTISAIVTN
+
+residue 267 in reference : T    <-- must be T
+alignment column : 327
+
+  context(+-5)   residue267   protein
+  ------------   ----------   -------
+  -EAGNTTISAI    T            NYLC_PAEUR|Nylon_polyamide|Q79F77   <== NylC reference
+  -FHQNTTIGAI    T            MEGAHIT-MetaBAT2Refined-SRS019026.43|IHJEHN_00035
+  -SGANTTIACV    T            MEGAHIT-MetaBAT2Refined-SRS019026.6|JFHEFC_0843
+  -GTVNTTIGFV    T            MEGAHIT-MetaBAT2Refined-SRS098620.11|OKNNIM_00710
+  -LRTNTTIGAI    T            MEGAHIT-MetaBAT2Refined-SRS143062.14|NCJAAH_01367
+  -FHQNTTIGAI    T            MEGAHIT-MetaBAT2Refined-SRS147149.6|LMMJCP_01082
+  -TRTNTTIGAI    T            MEGAHIT-MaxBin2Refined-SRS144374.028|KIFIBF_00795
+  -PKLNTTIGVI    T            MEGAHIT-MaxBin2Refined-SRS144427.002|OMODMO_00949
+  MEKGNTTIGAI    T            MEGAHIT-MetaBAT2Refined-SRS014473.10_sub|NEOBMD_00356
+  -AGRNTTIGVI    T            MEGAHIT-MetaBAT2Refined-SRS065542.37|KGPKPC_00379
+  MEKGNTTIGAI    T            MEGAHIT-MetaBAT2Refined-SRS143214.24|KGEJJG_00842
+  MEKGNTTIGAI    T            MEGAHIT-MetaBAT2Refined-SRS143509.15|LEHJNG_00857
+  -ATTNTTIACI    T            MEGAHIT-MetaBAT2Refined-SRS143529.18|PCLCNA_01021

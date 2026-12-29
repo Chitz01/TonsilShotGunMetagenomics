@@ -1,0 +1,6 @@
+genus                               oral            tonsil
+g__Actinomyces            50 ( 4.66%)        5 ( 2.78%)
+g__Neisseria              33 ( 3.08%)        6 ( 3.33%)
+g__Granulicatella         24 ( 2.24%)        3 ( 1.67%)
+g__Corynebacterium        39 ( 3.63%)        0 ( 0.00%)
+g__Arachnia               14 ( 1.30%)        0 ( 0.00%)

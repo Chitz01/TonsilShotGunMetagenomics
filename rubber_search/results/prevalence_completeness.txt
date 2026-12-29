@@ -1,0 +1,39 @@
+MAGs analysed: 1253   (expect 1253)
+
+  hmp_oral hmp_tonsil 
+      1073        180 
+
+--- completeness by site ---
+$hmp_oral
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  50.03   78.92   93.04   86.70   97.39  100.00 
+
+$hmp_tonsil
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  51.50   79.47   93.25   86.95   97.00  100.00 
+
+
+	Wilcoxon rank sum test with continuity correction
+
+data:  completeness by site
+W = 97412, p-value = 0.8513
+alternative hypothesis: true location shift is not equal to 0
+
+
+=== NYLA_PAEUR  carriers: 100 ===
+                  Estimate  Std. Error   z value     Pr(>|z|)
+(Intercept)    -4.14329062 0.797148916 -5.197637 2.018379e-07
+sitehmp_tonsil -1.02966783 0.429465132 -2.397559 1.650474e-02
+completeness    0.02041258 0.008818873  2.314648 2.063222e-02
+
+=== NYLC_PAEUR  carriers: 54 ===
+                   Estimate Std. Error    z value     Pr(>|z|)
+(Intercept)    -11.86734542 2.24700593 -5.2814037 1.281979e-07
+sitehmp_tonsil  -0.30124483 0.44438053 -0.6778984 4.978361e-01
+completeness     0.09568527 0.02356849  4.0598818 4.909757e-05
+
+=== DSZA_RHOSG  carriers: 34 ===
+                 Estimate Std. Error    z value     Pr(>|z|)
+(Intercept)    -5.0101821 1.30740821 -3.8321482 0.0001270292
+sitehmp_tonsil -0.5653942 0.61015690 -0.9266374 0.3541148319
+completeness    0.0169725 0.01448341  1.1718580 0.2412540557
